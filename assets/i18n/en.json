@@ -1,0 +1,463 @@
+{
+  "meta": {
+    "lang": "en",
+    "dir": "ltr",
+    "label": "English",
+    "title": "ABA · Professional Trading Alliance — Connecting Capital with Professional Trading Intelligence",
+    "description": "ABA is a professional trading alliance connecting investors with vetted trading engines. Your capital stays in your own account. Copy trading. 50/50 profit share. H1 2026: +175.21% best month.",
+    "og_title": "ABA · Professional Trading Alliance",
+    "og_description": "ABA is a professional trading alliance connecting investors with vetted trading engines. Your capital stays in your own account. Copy trading. 50/50 profit share. H1 2026: +175.21% best month.",
+    "twitter_title": "ABA · Professional Trading Alliance",
+    "twitter_description": "ABA is a professional trading alliance connecting investors with vetted trading engines. Your capital stays in your own account. Copy trading. 50/50 profit share. H1 2026: +175.21% best month."
+  },
+  "nav": {
+    "alliance": "The Alliance",
+    "ecosystem": "Ecosystem",
+    "how": "How It Works",
+    "performance": "Performance",
+    "why": "Why TMGM",
+    "faq": "FAQ",
+    "cta": "Get Started",
+    "flow": "ABA Flow",
+    "compound": "Calculator",
+    "tagline": "Professional Trading Alliance"
+  },
+  "hero": {
+    "eyebrow": "ABA · Professional Trading Alliance",
+    "title_a": "Connecting",
+    "title_b": "Capital",
+    "title_c": "with Professional",
+    "title_d": "Trading Intelligence.",
+    "sub": "Your capital stays in your own account. Professional trading teams execute the strategy. Everyone shares the results — 50/50.",
+    "cta_primary": "See Performance",
+    "cta_secondary": "How It Works",
+    "badge": "Trading Engine Aggregator",
+    "stat1_v": "H1 2026",
+    "stat1_l": "Live Track Record",
+    "stat2_v": "+175.2%",
+    "stat2_l": "Best Month · Jan 2026",
+    "stat3_v": "50/50",
+    "stat3_l": "Profit Share",
+    "scroll": "Scroll to explore"
+  },
+  "alliance": {
+    "eyebrow": "The Alliance",
+    "title": "One platform. Many <em class=\"accent\">trading engines</em>. Your account.",
+    "lead": "ABA is a professional trading alliance that connects investors with rigorously selected professional trading teams — Trading Engines.",
+    "points": [
+      {
+        "t": "Vetted Engines",
+        "d": "Each trading team is screened and connected through a standardized, transparent partnership model."
+      },
+      {
+        "t": "Copy Trading",
+        "d": "Strategies are mirrored into your own trading account automatically."
+      },
+      {
+        "t": "You Stay In Control",
+        "d": "Capital remains in your name. You own the account — the engine powers it."
+      }
+    ]
+  },
+  "ecosystem": {
+    "eyebrow": "The Ecosystem",
+    "title": "Three parties. One aligned outcome.",
+    "lead": "ABA is the connector. Capital meets capability. Results are shared.",
+    "flow_title": "The ABA Flow",
+    "nodes": [
+      {
+        "n": "01",
+        "t": "Capital",
+        "d": "Investors provide capital through their own TMGM account.",
+        "tag": "You"
+      },
+      {
+        "n": "02",
+        "t": "Trading Engine",
+        "d": "Professional teams design and execute the strategies.",
+        "tag": "HOME 豪门"
+      },
+      {
+        "n": "03",
+        "t": "Copy Trading",
+        "d": "Trades are mirrored automatically into your account.",
+        "tag": "Automated"
+      },
+      {
+        "n": "04",
+        "t": "Profit Sharing",
+        "d": "Net results split 50% / 50% between you and the engine.",
+        "tag": "Fair"
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "How It Works",
+    "title": "Simple by design.",
+    "lead": "No trading experience required. The engine does the work — you watch it grow.",
+    "steps": [
+      {
+        "n": "1",
+        "t": "Open Your Account",
+        "d": "Open a TMGM account and fund it — it stays in your name."
+      },
+      {
+        "n": "2",
+        "t": "Copy the Engine",
+        "d": "Enable copy trading to mirror HOME 豪门's professional strategies."
+      },
+      {
+        "n": "3",
+        "t": "Grow Together",
+        "d": "Trades execute automatically. Profits are shared 50/50."
+      }
+    ],
+    "pillars_title": "Managed by Experts. Built for Growth.",
+    "pillars": [
+      {
+        "t": "Simple & Easy Copy Trading",
+        "d": "One click to mirror professional strategies into your account."
+      },
+      {
+        "t": "Strategies Executed by Professionals",
+        "d": "Real teams, real execution, real track record."
+      },
+      {
+        "t": "Learn While You Grow",
+        "d": "Follow the engine. Understand the market as your capital compounds."
+      },
+      {
+        "t": "Put Your Capital to Work",
+        "d": "Let professional execution put your capital to work 24/5."
+      }
+    ]
+  },
+  "perf": {
+    "eyebrow": "Live Performance",
+    "title": "Real performance. Transparent track record.",
+    "lead": "We believe only in real, verifiable trading performance. H1 2026 monthly results from live trading.",
+    "months": {
+      "jan": {
+        "m": "Jan 2026",
+        "r": "+175.21%"
+      },
+      "feb": {
+        "m": "Feb 2026",
+        "r": "+47.00%"
+      },
+      "mar": {
+        "m": "Mar 2026",
+        "r": "+6.74%"
+      },
+      "apr": {
+        "m": "Apr 2026",
+        "r": "+48.59%"
+      },
+      "may": {
+        "m": "May 2026",
+        "r": "+44.01%"
+      },
+      "jun": {
+        "m": "Jun 2026",
+        "r": "+43.81%"
+      }
+    },
+    "hist": "Historical monthly performance: 10% ~ 40% (based on historical performance)",
+    "share_title": "Performance Sharing Model",
+    "share_you": "Capital Provider",
+    "share_engine": "ABA × HOME",
+    "share_50": "50%",
+    "share_note": "Aligned incentives — the engine earns only when you earn.",
+    "chart_alt": "ABA × HOME monthly performance chart — {m}: {r}",
+    "view_report": "View {m} Report",
+    "chart_title": "ABA × HOME · H1 2026",
+    "legend_monthly": "Monthly Return",
+    "legend_best": "Best Month",
+    "chart_aria": "ABA × HOME H1 2026 monthly performance bar chart",
+    "report_alt": "{m} performance report — {r}",
+    "lightbox_title": "Monthly Report",
+    "lightbox_close": "Close report",
+    "bar_alt": "{m}: {r}"
+  },
+  "compound": {
+    "eyebrow": "Compound Growth",
+    "title": "See your <em class=\"accent\">capital compound</em>.",
+    "lead": "Illustrative projection at 20% monthly returns with all profits reinvested. Your 50% share, month by month.",
+    "capital": "Capital",
+    "year1": "Year 1",
+    "year2": "Year 2",
+    "m1": "Month 1",
+    "m3": "Month 3",
+    "m6": "Month 6",
+    "m9": "Month 9",
+    "m12": "Month 12",
+    "m15": "Month 15",
+    "m18": "Month 18",
+    "m21": "Month 21",
+    "m24": "Month 24",
+    "disclaimer": "Figures shown are for illustrative purposes only. Actual performance may vary depending on market conditions and other relevant factors.",
+    "cta": "Start Participating",
+    "month": "Month",
+    "months": "Months",
+    "share_monthly": "Monthly share",
+    "share_cumulative": "Cumulative",
+    "big_label": "Your 50% share · Month {m}"
+  },
+  "why": {
+    "eyebrow": "Why TMGM",
+    "title": "A globally regulated home for your capital.",
+    "lead": "ABA × HOME executes on TMGM — one of the world's most trusted brokers.",
+    "facts_title": "Key Facts",
+    "facts": {
+      "founded": {
+        "k": "Founded",
+        "v": "2013"
+      },
+      "volume": {
+        "k": "Monthly Trading Volume",
+        "v": "$400B+"
+      },
+      "min_dep": {
+        "k": "Minimum Deposit",
+        "v": "$50"
+      },
+      "leverage": {
+        "k": "Maximum Leverage",
+        "v": "1:1000"
+      },
+      "support": {
+        "k": "Support",
+        "v": "24/7 Multilingual"
+      }
+    },
+    "badges_title": "Trusted Worldwide",
+    "regulators_title": "Regulatory Authorities & Licences",
+    "regulators": [
+      {
+        "k": "ASIC",
+        "v": "Australia · AFSL 436416",
+        "t": "Tier-1 financial regulator"
+      },
+      {
+        "k": "VFSC",
+        "v": "Vanuatu · No. 40356"
+      },
+      {
+        "k": "FSC",
+        "v": "Mauritius · GB22201012"
+      },
+      {
+        "k": "FMA",
+        "v": "New Zealand · FSP 569807"
+      }
+    ],
+    "funds_title": "How Your Funds Are Protected",
+    "funds": [
+      "Client funds fully segregated from company operating funds.",
+      "Subject to strict external audits required by ASIC.",
+      "Safeguarded with AA-rated Australian banking partners.",
+      "Multiple deposit & withdrawal methods: USDT, bank transfer, Visa, Mastercard, Google Pay, RMB."
+    ],
+    "badges": [
+      {
+        "t": "Client Funds Held with NAB",
+        "d": "Segregated with an AA-rated Australian bank"
+      },
+      {
+        "t": "Official Partner of Chelsea FC",
+        "d": "Global brand partnership"
+      },
+      {
+        "t": "200,000+ Clients",
+        "d": "Trusted worldwide"
+      },
+      {
+        "t": "USD 10M Professional Indemnity",
+        "d": "Insurance protection"
+      },
+      {
+        "t": "12,000+ Instruments",
+        "d": "Forex, metals, indices, crypto"
+      },
+      {
+        "t": "Negative Balance Protection",
+        "d": "Available for retail clients"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "Trusted by our community.",
+    "lead": "Real members. Real words. Growing together since H1 2026.",
+    "coming": "Testimonials coming soon — join the community and be part of the story.",
+    "items": [
+      {
+        "q": "I'd tried signal groups before, but this is different — the strategy is executed inside my own TMGM account. I can open my app anytime and see every single fill myself. That transparency is why I stayed.",
+        "name": "Kevin Li",
+        "role": "Copier · Guangzhou · 4 months",
+        "stars": 5
+      },
+      {
+        "q": "The 50/50 split is the fairest model I've come across. The engine only earns when I earn — that alignment matters more to me than any marketing promise.",
+        "name": "Seo-yeon Park",
+        "role": "Investor · Seoul · 6 months",
+        "stars": 5
+      },
+      {
+        "q": "I knew nothing about trading when I started. The team explained copy trading in plain language, and the monthly reports were easy to follow. My capital stayed in my own name the whole time.",
+        "name": "Minh Tran",
+        "role": "New investor · Ho Chi Minh City · 3 months",
+        "stars": 5
+      },
+      {
+        "q": "Before joining, I checked the regulation carefully. TMGM's ASIC licence and the NAB client-funds arrangement gave me the confidence to start. Support even replied in Thai — that was the final touch.",
+        "name": "Chatchai S.",
+        "role": "Member · Bangkok · 2 months",
+        "stars": 5
+      },
+      {
+        "q": "I compared three copy-trading platforms before choosing ABA. What won was the transparency — real monthly numbers, a verifiable track record, and profit sharing instead of fixed management fees.",
+        "name": "Daniel K.",
+        "role": "Trader · Kuala Lumpur · 5 months",
+        "stars": 5
+      },
+      {
+        "q": "The compounding calculator made it concrete for me. I started small to test, and the statements matched the published results month after month. I'm now planning my next allocation.",
+        "name": "Angela W.",
+        "role": "Capital provider · Hong Kong · 6 months",
+        "stars": 5
+      }
+    ],
+    "stars": "{n} out of 5 stars"
+  },
+  "downloads": {
+    "eyebrow": "Resources",
+    "title": "Download the ABA × HOME materials.",
+    "lead": "Guides in your language. Everything you need to understand the alliance.",
+    "cta": "Download",
+    "note": "Materials are updated regularly.",
+    "zh": "Mandarin 中文",
+    "en": "English",
+    "ko": "Korean 한국어",
+    "vi": "Vietnamese Tiếng Việt",
+    "th": "Thai ไทย",
+    "zh_soon": "Available now",
+    "soon": "Coming soon",
+    "desc_zh": "Complete Mandarin guide — program details, verified performance and onboarding.",
+    "desc_en": "Complete English guide — program details, verified performance and onboarding.",
+    "desc_ko": "Complete Korean guide — program details, verified performance and onboarding.",
+    "desc_vi": "Complete Vietnamese guide — program details, verified performance and onboarding.",
+    "desc_th": "Complete Thai guide — program details, verified performance and onboarding.",
+    "soon_reason": "Full guide in preparation — available soon."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered.",
+    "items": [
+      {
+        "q": "Do I hand over my money to ABA?",
+        "a": "No. Your capital stays in your own TMGM account, under your name and control, at all times. ABA connects you with professional trading engines through copy trading — not custody."
+      },
+      {
+        "q": "How does the 50/50 profit share work?",
+        "a": "When copy trading generates profit, it is split 50% to you (the capital provider) and 50% to the trading engine. Incentives are aligned: the engine earns more only when you earn more."
+      },
+      {
+        "q": "What is a Trading Engine?",
+        "a": "A Trading Engine is a professional trading team — with its own strategy, risk management and track record — integrated into the ABA ecosystem. HOME 豪门 is the first and core engine."
+      },
+      {
+        "q": "Is trading risky?",
+        "a": "Yes. All investments involve risk. Capital remaining in your own account does not remove market risk. ABA provides account autonomy and professional execution — not a guarantee of returns."
+      },
+      {
+        "q": "How do I get started?",
+        "a": "Open a TMGM account, fund it, and enable copy trading with HOME 豪门. Detailed multilingual guides are available in our Resources section."
+      },
+      {
+        "q": "Is TMGM regulated?",
+        "a": "Yes. TMGM is licensed by ASIC (AFSL 436416), VFSC, FSC Mauritius and FMA New Zealand. Client funds are segregated and held with AA-rated Australian banks."
+      }
+    ]
+  },
+  "cta_final": {
+    "title": "Your capital. Their expertise. <em class=\"accent accent-green\">Shared success</em>.",
+    "sub": "Join the alliance and let returns be driven by the market — built on expertise.",
+    "button": "Contact ABA Today",
+    "email": "helloabaglobal@gmail.com"
+  },
+  "footer": {
+    "tagline": "ABA · Professional Trading Alliance — Connecting Capital with Professional Trading Intelligence.",
+    "nav_title": "Navigate",
+    "materials_title": "Materials",
+    "contact_title": "Contact",
+    "rights": "© 2026 ABA · All rights reserved.",
+    "disclaimer_title": "Risk Warning",
+    "disclaimer": "Trading in financial markets involves substantial risk of loss and may not be suitable for all investors. Past performance is not indicative of future results. ABA is a professional trading alliance that connects capital with professional trading teams via copy trading. Capital remains in the investor's own account. ABA does not guarantee returns and is not a licensed financial adviser. TMGM is a licensed brokerage (AFSL 436416) providing trade execution services only. Please assess your risk tolerance carefully and allocate your capital responsibly.",
+    "made": "Managed by Experts · Built for Growth",
+    "back_top": "Back to top"
+  },
+  "cookie": {
+    "msg": "We use browser storage to remember your language and preferences on this site.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "trust": {
+    "title": "Regulated & trusted worldwide"
+  },
+  "flow": {
+    "eyebrow": "The ABA Flow",
+    "title": "Capital in. Intelligence applied. <em class=\"accent\">Results shared</em>.",
+    "lead": "Five roles. One aligned system — from your capital to shared profits.",
+    "nodes": [
+      {
+        "n": "01",
+        "t": "Capital",
+        "d": "Investors provide capital through their own TMGM account.",
+        "tag": "You"
+      },
+      {
+        "n": "02",
+        "t": "ABA",
+        "d": "The connector — screening, integrating and coordinating professional trading teams.",
+        "tag": "Connector"
+      },
+      {
+        "n": "03",
+        "t": "Trading Engine",
+        "d": "Professional teams design and execute the strategies.",
+        "tag": "HOME 豪门"
+      },
+      {
+        "n": "04",
+        "t": "Copy Trading",
+        "d": "Trades are mirrored automatically into your account.",
+        "tag": "Automated"
+      },
+      {
+        "n": "05",
+        "t": "Profit Sharing",
+        "d": "Net results split 50% / 50% between you and the engine.",
+        "tag": "Fair"
+      }
+    ]
+  },
+  "alts": {
+    "aba_logo": "ABA logo",
+    "home_logo": "HOME 豪门 logo",
+    "tmgm_logo": "TMGM logo",
+    "alliance": "ABA — the professional trading alliance"
+  },
+  "a11y": {
+    "menu": "Menu",
+    "close": "Close",
+    "lang": "Change language",
+    "hero": "Hero — ABA",
+    "primary_nav": "Primary",
+    "mobile_nav": "Mobile",
+    "home": "ABA — home",
+    "cookie": "Cookie notice",
+    "cap_group": "Capital amount",
+    "video": "ABA logo animation"
+  }
+}

@@ -1,0 +1,35 @@
+# ABA — Professional Trading Alliance
+
+> ABA (ABA.onl) is a professional trading alliance that connects investors' capital with vetted professional trading teams ("Trading Engines") through copy trading. Investors keep their capital in their own TMGM trading account — under their name and control — and share trading profits 50/50 with the trading engine. One-liner: "Connecting Capital with Professional Trading Intelligence."
+
+## What is ABA?
+ABA is a connector, not a trading team: it screens, integrates and connects professional trading houses ("Trading Engines") to investors. Capital providers never hand over funds — capital stays in their own TMGM account, and trades are mirrored automatically via copy trading. ABA does not hold or custody client funds.
+
+## Key facts
+- Model: Copy trading alliance — connecting capital ↔ trading engines
+- Profit share: 50% to capital provider / 50% to trading engine (net trading profits)
+- Core trading engine: HOME 豪门 (first and core engine; more engines to come)
+- Trading platform: TMGM (regulated: ASIC AFSL 436416, VFSC No. 40356, FSC Mauritius, FMA New Zealand)
+- H1 2026 monthly returns (historical): Jan +175.21%, Feb +47.00%, Mar +6.74%, Apr +48.59%, May +44.01%, Jun +43.81%
+- Historical monthly performance range: 10%–40%
+- No management fee, no fee on principal
+- Contact: helloabaglobal@gmail.com
+
+## How it works
+1. Open a TMGM account and fund it (the account stays in your name)
+2. Enable copy trading with a vetted trading engine (HOME 豪门)
+3. Trades execute automatically; net profits are split 50/50
+
+## Important
+- [Full brand document](llms-full.txt) — complete business model, performance, risk & FAQ
+- [Profit sharing model](pricing.md) — 50/50 model + compound illustration
+
+## Pages
+- [ABA.onl — full brand site](https://aba.onl/)
+
+## Contact
+- Email: helloabaglobal@gmail.com
+- Domain: ABA.onl ("onl" = online)
+
+## Disclaimer
+Trading in financial markets involves substantial risk of loss and may not be suitable for all investors. Past performance is not indicative of future results. Funds remaining in your own account do not remove market risk. ABA provides account autonomy and professional execution — not a guarantee of returns — and is not a licensed financial adviser.

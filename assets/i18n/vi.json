@@ -1,0 +1,463 @@
+{
+  "meta": {
+    "lang": "vi",
+    "dir": "ltr",
+    "label": "Tiếng Việt",
+    "title": "ABA · Liên minh Giao dịch Chuyên nghiệp — Kết nối Vốn với Trí tuệ Giao dịch",
+    "description": "ABA là liên minh giao dịch chuyên nghiệp kết nối nhà đầu tư với các trading engine đã thẩm định. Vốn nằm trong tài khoản của bạn. Copy trading, chia sẻ lợi nhuận 50/50. Tháng tốt nhất H1 2026: +175.21%.",
+    "og_title": "ABA · Liên minh Giao dịch Chuyên nghiệp",
+    "og_description": "ABA là liên minh giao dịch chuyên nghiệp kết nối nhà đầu tư với các trading engine đã thẩm định. Vốn nằm trong tài khoản của bạn. Copy trading, chia sẻ lợi nhuận 50/50. Tháng tốt nhất H1 2026: +175.21%.",
+    "twitter_title": "ABA · Liên minh Giao dịch Chuyên nghiệp",
+    "twitter_description": "ABA là liên minh giao dịch chuyên nghiệp kết nối nhà đầu tư với các trading engine đã thẩm định. Vốn nằm trong tài khoản của bạn. Copy trading, chia sẻ lợi nhuận 50/50. Tháng tốt nhất H1 2026: +175.21%."
+  },
+  "nav": {
+    "alliance": "Liên minh",
+    "ecosystem": "Hệ sinh thái",
+    "how": "Cách hoạt động",
+    "performance": "Kết quả",
+    "why": "Vì sao TMGM",
+    "faq": "FAQ",
+    "cta": "Bắt đầu",
+    "flow": "Quy trình ABA",
+    "compound": "Máy tính lãi kép",
+    "tagline": "Liên minh giao dịch chuyên nghiệp"
+  },
+  "hero": {
+    "eyebrow": "ABA · Liên minh Giao dịch Chuyên nghiệp",
+    "title_a": "Kết nối",
+    "title_b": "Nguồn vốn",
+    "title_c": "với Trí tuệ",
+    "title_d": "Giao dịch Chuyên nghiệp.",
+    "sub": "Vốn của bạn vẫn nằm trong tài khoản của chính bạn. Đội ngũ chuyên nghiệp thực hiện chiến lược. Kết quả được chia sẻ — 50/50.",
+    "cta_primary": "Xem Kết quả",
+    "cta_secondary": "Cách hoạt động",
+    "badge": "Nền tảng tổng hợp Trading Engine",
+    "stat1_v": "H1 2026",
+    "stat1_l": "Thành tích giao dịch thực",
+    "stat2_v": "+175.2%",
+    "stat2_l": "Tháng tốt nhất · Tháng 1/2026",
+    "stat3_v": "50/50",
+    "stat3_l": "Chia sẻ lợi nhuận",
+    "scroll": "Cuộn để khám phá"
+  },
+  "alliance": {
+    "eyebrow": "Liên minh",
+    "title": "Một nền tảng. Nhiều <em class=\"accent\">engine giao dịch</em>. Tài khoản của bạn.",
+    "lead": "ABA là một liên minh giao dịch chuyên nghiệp kết nối nhà đầu tư với các đội ngũ giao dịch chuyên nghiệp được tuyển chọn kỹ lưỡng — Trading Engine.",
+    "points": [
+      {
+        "t": "Engine đã được thẩm định",
+        "d": "Mỗi đội ngũ giao dịch được sàng lọc và kết nối qua mô hình hợp tác chuẩn hóa, minh bạch."
+      },
+      {
+        "t": "Copy Trading",
+        "d": "Chiến lược được tự động phản chiếu vào tài khoản của bạn."
+      },
+      {
+        "t": "Bạn nắm quyền kiểm soát",
+        "d": "Vốn vẫn đứng tên bạn. Bạn sở hữu tài khoản — engine vận hành nó."
+      }
+    ]
+  },
+  "ecosystem": {
+    "eyebrow": "Hệ sinh thái",
+    "title": "Ba bên. Một mục tiêu chung.",
+    "lead": "ABA là cầu nối. Vốn gặp gỡ năng lực. Kết quả được chia sẻ.",
+    "flow_title": "Dòng chảy ABA",
+    "nodes": [
+      {
+        "n": "01",
+        "t": "Nguồn vốn",
+        "d": "Nhà đầu tư cung cấp vốn qua tài khoản TMGM của chính mình.",
+        "tag": "Bạn"
+      },
+      {
+        "n": "02",
+        "t": "Trading Engine",
+        "d": "Đội ngũ chuyên nghiệp thiết kế và thực hiện chiến lược.",
+        "tag": "HOME 豪门"
+      },
+      {
+        "n": "03",
+        "t": "Copy Trading",
+        "d": "Lệnh được tự động phản chiếu vào tài khoản của bạn.",
+        "tag": "Tự động"
+      },
+      {
+        "n": "04",
+        "t": "Chia sẻ lợi nhuận",
+        "d": "Lợi nhuận ròng chia 50% / 50% giữa bạn và engine.",
+        "tag": "Công bằng"
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Cách hoạt động",
+    "title": "Đơn giản bởi thiết kế.",
+    "lead": "Không cần kinh nghiệm giao dịch. Engine làm việc — bạn chứng kiến tài sản tăng trưởng.",
+    "steps": [
+      {
+        "n": "1",
+        "t": "Mở tài khoản",
+        "d": "Mở tài khoản TMGM và nạp vốn — tài khoản đứng tên bạn."
+      },
+      {
+        "n": "2",
+        "t": "Copy Engine",
+        "d": "Kích hoạt copy trading để phản chiếu chiến lược chuyên nghiệp của HOME 豪门."
+      },
+      {
+        "n": "3",
+        "t": "Cùng tăng trưởng",
+        "d": "Lệnh tự động thực hiện. Lợi nhuận chia sẻ 50/50."
+      }
+    ],
+    "pillars_title": "Quản lý bởi chuyên gia. Xây dựng cho tăng trưởng.",
+    "pillars": [
+      {
+        "t": "Copy Trading đơn giản & dễ dàng",
+        "d": "Một cú nhấp để phản chiếu chiến lược chuyên nghiệp vào tài khoản."
+      },
+      {
+        "t": "Chiến lược do chuyên gia thực hiện",
+        "d": "Đội ngũ thực, thực thi thực, thành tích thực."
+      },
+      {
+        "t": "Học hỏi trong khi phát triển",
+        "d": "Đồng hành cùng engine. Hiểu thị trường khi vốn tăng trưởng kép."
+      },
+      {
+        "t": "Đưa vốn vào hoạt động",
+        "d": "Để sự thực thi chuyên nghiệp đưa vốn của bạn vào hoạt động 24/5."
+      }
+    ]
+  },
+  "perf": {
+    "eyebrow": "Kết quả thực",
+    "title": "Kết quả thực. Thành tích minh bạch.",
+    "lead": "Chúng tôi chỉ tin vào thành tích giao dịch thực và kiểm chứng được. Kết quả tháng H1 2026 từ giao dịch thực.",
+    "months": {
+      "jan": {
+        "m": "Tháng 1/2026",
+        "r": "+175.21%"
+      },
+      "feb": {
+        "m": "Tháng 2/2026",
+        "r": "+47.00%"
+      },
+      "mar": {
+        "m": "Tháng 3/2026",
+        "r": "+6.74%"
+      },
+      "apr": {
+        "m": "Tháng 4/2026",
+        "r": "+48.59%"
+      },
+      "may": {
+        "m": "Tháng 5/2026",
+        "r": "+44.01%"
+      },
+      "jun": {
+        "m": "Tháng 6/2026",
+        "r": "+43.81%"
+      }
+    },
+    "hist": "Kết quả tháng lịch sử: 10% ~ 40% (dựa trên kết quả lịch sử)",
+    "share_title": "Mô hình chia sẻ kết quả",
+    "share_you": "Nhà cung cấp vốn",
+    "share_engine": "ABA × HOME",
+    "share_50": "50%",
+    "share_note": "Lợi ích gắn kết — engine chỉ kiếm được nhiều hơn khi bạn kiếm được nhiều hơn.",
+    "chart_alt": "Biểu đồ kết quả tháng ABA × HOME — {m}: {r}",
+    "view_report": "Xem báo cáo {m}",
+    "chart_title": "ABA × HOME · H1 2026",
+    "legend_monthly": "Lợi nhuận tháng",
+    "legend_best": "Tháng tốt nhất",
+    "chart_aria": "Biểu đồ cột hiệu suất theo tháng H1 2026 của ABA × HOME",
+    "report_alt": "Báo cáo hiệu suất {m} — {r}",
+    "lightbox_title": "Báo cáo tháng",
+    "lightbox_close": "Đóng báo cáo",
+    "bar_alt": "{m}: {r}"
+  },
+  "compound": {
+    "eyebrow": "Tăng trưởng kép",
+    "title": "Xem <em class=\"accent\">vốn của bạn tăng trưởng kép</em>.",
+    "lead": "Dự phóng minh họa với lợi nhuận 20%/tháng và toàn bộ lợi nhuận được tái đầu tư. Phần 50% của bạn, từng tháng.",
+    "capital": "Vốn",
+    "year1": "Năm 1",
+    "year2": "Năm 2",
+    "m1": "Tháng 1",
+    "m3": "Tháng 3",
+    "m6": "Tháng 6",
+    "m9": "Tháng 9",
+    "m12": "Tháng 12",
+    "m15": "Tháng 15",
+    "m18": "Tháng 18",
+    "m21": "Tháng 21",
+    "m24": "Tháng 24",
+    "disclaimer": "Các con số chỉ mang tính minh họa. Kết quả thực tế có thể khác tùy điều kiện thị trường và các yếu tố liên quan khác.",
+    "cta": "Bắt đầu tham gia",
+    "month": "Tháng",
+    "months": "Số tháng",
+    "share_monthly": "Phần chia hàng tháng",
+    "share_cumulative": "Tích lũy",
+    "big_label": "Phần 50% của bạn · Tháng {m}"
+  },
+  "why": {
+    "eyebrow": "Vì sao TMGM",
+    "title": "Một mái nhà được quản lý toàn cầu cho vốn của bạn.",
+    "lead": "ABA × HOME thực hiện giao dịch trên TMGM — một trong những nhà môi giới đáng tin cậy nhất thế giới.",
+    "facts_title": "Số liệu chính",
+    "facts": {
+      "founded": {
+        "k": "Thành lập",
+        "v": "2013"
+      },
+      "volume": {
+        "k": "Khối lượng giao dịch/tháng",
+        "v": "$400B+"
+      },
+      "min_dep": {
+        "k": "Nạp tối thiểu",
+        "v": "$50"
+      },
+      "leverage": {
+        "k": "Đòn bẩy tối đa",
+        "v": "1:1000"
+      },
+      "support": {
+        "k": "Hỗ trợ",
+        "v": "24/7 đa ngôn ngữ"
+      }
+    },
+    "badges_title": "Được tin cậy toàn cầu",
+    "regulators_title": "Cơ quan quản lý & giấy phép",
+    "regulators": [
+      {
+        "k": "ASIC",
+        "v": "Úc · AFSL 436416",
+        "t": "Cơ quan quản lý tài chính Tier-1"
+      },
+      {
+        "k": "VFSC",
+        "v": "Vanuatu · Số 40356"
+      },
+      {
+        "k": "FSC",
+        "v": "Mauritius · GB22201012"
+      },
+      {
+        "k": "FMA",
+        "v": "New Zealand · FSP 569807"
+      }
+    ],
+    "funds_title": "Vốn của bạn được bảo vệ như thế nào",
+    "funds": [
+      "Vốn khách hàng tách biệt hoàn toàn khỏi vốn vận hành của công ty.",
+      "Chịu kiểm toán độc lập nghiêm ngặt theo yêu cầu của ASIC.",
+      "Được bảo quản tại các ngân hàng Úc xếp hạng AA.",
+      "Nhiều phương thức nạp/rút: USDT, chuyển khoản ngân hàng, Visa, Mastercard, Google Pay, RMB."
+    ],
+    "badges": [
+      {
+        "t": "Tiền khách hàng lưu giữ tại NAB",
+        "d": "Được tách biệt tại ngân hàng Úc xếp hạng AA"
+      },
+      {
+        "t": "Đối tác chính thức của Chelsea FC",
+        "d": "Quan hệ đối tác thương hiệu toàn cầu"
+      },
+      {
+        "t": "200,000+ khách hàng",
+        "d": "Được tin cậy toàn cầu"
+      },
+      {
+        "t": "Bảo hiểm trách nhiệm nghề nghiệp 10 triệu USD",
+        "d": "Bảo vệ bằng bảo hiểm"
+      },
+      {
+        "t": "12,000+ sản phẩm giao dịch",
+        "d": "Ngoại hối, kim loại, chỉ số, tiền điện tử"
+      },
+      {
+        "t": "Bảo vệ số dư âm",
+        "d": "Dành cho khách hàng bán lẻ"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Chia sẻ",
+    "title": "Được cộng đồng tin cậy.",
+    "lead": "Thành viên thực. Lời chia sẻ thực. Cùng tăng trưởng từ H1 2026.",
+    "coming": "Chia sẻ sắp ra mắt — tham gia cộng đồng và trở thành một phần của câu chuyện.",
+    "items": [
+      {
+        "q": "Trước đây tôi từng theo các nhóm tín hiệu, nhưng ở đây khác hẳn — chiến lược được thực hiện ngay trong tài khoản TMGM của tôi. Mở app là tôi tự thấy từng lệnh khớp. Sự minh bạch đó là lý do tôi ở lại.",
+        "name": "Lý Vĩ",
+        "role": "Người copy · Quảng Châu · 4 tháng",
+        "stars": 5
+      },
+      {
+        "q": "Chia 50/50 là mô hình công bằng nhất tôi từng thấy. Engine chỉ kiếm được khi tôi kiếm được — sự gắn kết lợi ích đó quan trọng hơn mọi lời hứa marketing.",
+        "name": "Park Seo-yeon",
+        "role": "Nhà đầu tư · Seoul · 6 tháng",
+        "stars": 5
+      },
+      {
+        "q": "Khi bắt đầu tôi không biết gì về giao dịch. Đội ngũ giải thích copy trading bằng ngôn ngữ đơn giản, báo cáo hàng tháng dễ theo dõi. Vốn của tôi luôn đứng tên chính mình.",
+        "name": "Minh Trần",
+        "role": "Nhà đầu tư mới · TP. Hồ Chí Minh · 3 tháng",
+        "stars": 5
+      },
+      {
+        "q": "Trước khi tham gia, tôi đã kiểm tra kỹ về quản lý. Giấy phép ASIC của TMGM và cơ chế tách biệt tiền khách hàng tại NAB cho tôi sự tự tin. Hỗ trợ còn trả lời bằng tiếng Thái — đó là điểm cộng cuối cùng.",
+        "name": "Chatchai S.",
+        "role": "Thành viên · Bangkok · 2 tháng",
+        "stars": 5
+      },
+      {
+        "q": "Tôi đã so sánh ba nền tảng copy trading trước khi chọn ABA. Điều quyết định là sự minh bạch — số liệu hàng tháng thực, thành tích kiểm chứng được, và chia sẻ lợi nhuận thay vì phí quản lý cố định.",
+        "name": "Daniel K.",
+        "role": "Nhà giao dịch · Kuala Lumpur · 5 tháng",
+        "stars": 5
+      },
+      {
+        "q": "Công cụ tính lãi kép giúp mọi thứ trở nên cụ thể. Tôi bắt đầu với số vốn nhỏ để thử, và sao kê khớp với kết quả công bố từng tháng. Giờ tôi đang lên kế hoạch phân bổ vốn tiếp theo.",
+        "name": "Angela W.",
+        "role": "Nhà cung cấp vốn · Hồng Kông · 6 tháng",
+        "stars": 5
+      }
+    ],
+    "stars": "{n} trên 5 sao"
+  },
+  "downloads": {
+    "eyebrow": "Tài liệu",
+    "title": "Tải tài liệu ABA × HOME.",
+    "lead": "Hướng dẫn bằng ngôn ngữ của bạn. Mọi thứ cần để hiểu về liên minh.",
+    "cta": "Tải xuống",
+    "note": "Tài liệu được cập nhật thường xuyên.",
+    "zh": "Tiếng Trung 中文",
+    "en": "Tiếng Anh English",
+    "ko": "Tiếng Hàn 한국어",
+    "vi": "Tiếng Việt",
+    "th": "Tiếng Thái ไทย",
+    "zh_soon": "Có sẵn ngay",
+    "soon": "Sắp ra mắt",
+    "desc_zh": "Hướng dẫn tiếng Trung đầy đủ — chi tiết chương trình, kết quả đã kiểm chứng và cách bắt đầu.",
+    "desc_en": "Hướng dẫn tiếng Anh đầy đủ — chi tiết chương trình, kết quả đã kiểm chứng và cách bắt đầu.",
+    "desc_ko": "Hướng dẫn tiếng Hàn đầy đủ — chi tiết chương trình, kết quả đã kiểm chứng và cách bắt đầu.",
+    "desc_vi": "Hướng dẫn tiếng Việt đầy đủ — chi tiết chương trình, kết quả đã kiểm chứng và cách bắt đầu.",
+    "desc_th": "Hướng dẫn tiếng Thái đầy đủ — chi tiết chương trình, kết quả đã kiểm chứng và cách bắt đầu.",
+    "soon_reason": "Hướng dẫn đầy đủ đang hoàn thiện — sắp ra mắt."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Thắc mắc, được giải đáp.",
+    "items": [
+      {
+        "q": "Tôi có phải giao tiền cho ABA không?",
+        "a": "Không. Vốn của bạn luôn nằm trong tài khoản TMGM của chính bạn, dưới tên và quyền kiểm soát của bạn. ABA kết nối bạn với các engine giao dịch chuyên nghiệp qua copy trading — không phải quản lý tài sản."
+      },
+      {
+        "q": "Cơ chế chia sẻ lợi nhuận 50/50 hoạt động thế nào?",
+        "a": "Khi copy trading tạo ra lợi nhuận, lợi nhuận được chia 50% cho bạn (nhà cung cấp vốn) và 50% cho engine giao dịch. Lợi ích gắn kết: engine chỉ kiếm được nhiều hơn khi bạn kiếm được nhiều hơn."
+      },
+      {
+        "q": "Trading Engine là gì?",
+        "a": "Trading Engine là một đội ngũ giao dịch chuyên nghiệp — có chiến lược, quản trị rủi ro và thành tích riêng — được tích hợp vào hệ sinh thái ABA. HOME 豪门 là engine đầu tiên và cốt lõi."
+      },
+      {
+        "q": "Giao dịch có rủi ro không?",
+        "a": "Có. Mọi khoản đầu tư đều có rủi ro. Vốn nằm trong tài khoản của bạn không loại bỏ rủi ro thị trường. ABA cung cấp quyền tự chủ tài khoản và thực thi chuyên nghiệp — không phải sự đảm bảo lợi nhuận."
+      },
+      {
+        "q": "Làm sao để bắt đầu?",
+        "a": "Mở tài khoản TMGM, nạp vốn và kích hoạt copy trading với HOME 豪门. Hướng dẫn đa ngôn ngữ chi tiết có trong mục Tài liệu."
+      },
+      {
+        "q": "TMGM có được quản lý không?",
+        "a": "Có. TMGM được cấp phép bởi ASIC (AFSL 436416), VFSC, FSC Mauritius và FMA New Zealand. Vốn khách hàng được tách biệt và lưu giữ tại ngân hàng Úc xếp hạng AA."
+      }
+    ]
+  },
+  "cta_final": {
+    "title": "Vốn của bạn. Chuyên môn của họ. <em class=\"accent accent-green\">Thành công chung</em>.",
+    "sub": "Tham gia liên minh — để lợi nhuận do thị trường dẫn dắt, được xây trên chuyên môn.",
+    "button": "Liên hệ ABA",
+    "email": "helloabaglobal@gmail.com"
+  },
+  "footer": {
+    "tagline": "ABA · Liên minh Giao dịch Chuyên nghiệp — Kết nối Vốn với Trí tuệ Giao dịch Chuyên nghiệp.",
+    "nav_title": "Điều hướng",
+    "materials_title": "Tài liệu",
+    "contact_title": "Liên hệ",
+    "rights": "© 2026 ABA · Bảo lưu mọi quyền.",
+    "disclaimer_title": "Cảnh báo rủi ro",
+    "disclaimer": "Giao dịch trên thị trường tài chính tiềm ẩn rủi ro thua lỗ đáng kể và có thể không phù hợp với mọi nhà đầu tư. Kết quả quá khứ không đảm bảo kết quả tương lai. ABA là liên minh giao dịch chuyên nghiệp kết nối vốn với các đội ngũ giao dịch chuyên nghiệp qua copy trading. Vốn nằm trong tài khoản của chính nhà đầu tư. ABA không đảm bảo lợi nhuận và không phải là cố vấn tài chính được cấp phép. TMGM là nhà môi giới được cấp phép (AFSL 436416) chỉ cung cấp dịch vụ thực thi giao dịch. Hãy đánh giá cẩn thận khả năng chấp nhận rủi ro và phân bổ vốn có trách nhiệm.",
+    "made": "Quản lý bởi chuyên gia · Xây dựng cho tăng trưởng",
+    "back_top": "Về đầu trang"
+  },
+  "cookie": {
+    "msg": "Chúng tôi dùng bộ nhớ trình duyệt để ghi nhớ ngôn ngữ và tùy chọn của bạn trên trang này.",
+    "accept": "Đồng ý",
+    "decline": "Từ chối"
+  },
+  "trust": {
+    "title": "Được cấp phép & tin cậy toàn cầu"
+  },
+  "flow": {
+    "eyebrow": "Dòng chảy ABA",
+    "title": "Vốn vào. Trí tuệ vận hành. <em class=\"accent\">Kết quả chia sẻ</em>.",
+    "lead": "Năm vai trò. Một hệ thống đồng nhất — từ vốn của bạn đến lợi nhuận chia sẻ.",
+    "nodes": [
+      {
+        "n": "01",
+        "t": "Nguồn vốn",
+        "d": "Nhà đầu tư cung cấp vốn qua tài khoản TMGM của chính mình.",
+        "tag": "Bạn"
+      },
+      {
+        "n": "02",
+        "t": "ABA",
+        "d": "Bộ kết nối — sàng lọc, tích hợp và điều phối các đội giao dịch chuyên nghiệp.",
+        "tag": "Bộ kết nối"
+      },
+      {
+        "n": "03",
+        "t": "Trading Engine",
+        "d": "Đội ngũ chuyên nghiệp thiết kế và thực hiện chiến lược.",
+        "tag": "HOME 豪门"
+      },
+      {
+        "n": "04",
+        "t": "Copy Trading",
+        "d": "Lệnh được tự động phản chiếu vào tài khoản của bạn.",
+        "tag": "Tự động"
+      },
+      {
+        "n": "05",
+        "t": "Chia sẻ lợi nhuận",
+        "d": "Lợi nhuận ròng chia 50% / 50% giữa bạn và engine.",
+        "tag": "Công bằng"
+      }
+    ]
+  },
+  "alts": {
+    "aba_logo": "Logo ABA",
+    "home_logo": "Logo HOME 豪门",
+    "tmgm_logo": "Logo TMGM",
+    "alliance": "ABA — liên minh giao dịch chuyên nghiệp"
+  },
+  "a11y": {
+    "menu": "Trình đơn",
+    "close": "Đóng",
+    "lang": "Đổi ngôn ngữ",
+    "hero": "Hero — ABA",
+    "primary_nav": "Điều hướng chính",
+    "mobile_nav": "Điều hướng di động",
+    "home": "ABA — trang chủ",
+    "cookie": "Thông báo cookie",
+    "cap_group": "Số tiền vốn",
+    "video": "Hoạt ảnh logo ABA"
+  }
+}

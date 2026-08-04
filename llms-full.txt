@@ -1,0 +1,112 @@
+# ABA — Professional Trading Alliance (full brand document)
+
+ABA (ABA.onl) is a professional trading alliance — a "Trading Engine Aggregator" — that connects investors' capital with vetted professional trading teams through copy trading. This document is the complete machine-readable summary of the ABA business model, performance, risk truths and FAQ.
+
+## 1. Business model
+
+ABA's core model in one sentence:
+
+> ABA connects capital (investors) with professional trading intelligence (vetted trading teams, "Trading Engines") via copy trading. Investors keep their capital in their own TMGM trading account and share trading profits 50/50.
+
+Three parties, one aligned outcome:
+
+- **Investor (Copier)** — provides capital through their own TMGM account; retains ownership and control of the account and funds at all times.
+- **Trading Engine (HOME 豪门)** — professional trading team that designs and executes strategies.
+- **ABA** — the connector and ecosystem platform: screens, integrates and connects professional trading teams; builds standardized, transparent, sustainable partnership models.
+
+ABA is not a single trading team, and it is not a custody or asset-management service. ABA does not hold client funds. The distinction from traditional fund management: funds stay in the investor's own account; professional execution is connected via copy trading.
+
+ABA's future architecture is engine-based: Trading Engine 01 = HOME 豪门, followed by Quant Funds, Algorithmic Strategies, Professional Traders and specialized strategy teams.
+
+## 2. The Trading Engine concept
+
+A Trading Engine is a professional trading team with its own strategy, risk management system, trading style and historical track record, integrated into the ABA ecosystem. HOME 豪门 is the first and core engine — it uses TMGM as its trading and copy-trading platform. Investors choose the engine that fits their needs and risk preferences; different engines may carry different strategies and risk profiles.
+
+## 3. Copy trading — the core USP
+
+- Investor funds → stay in the investor's own TMGM account
+- Professional trading team → provides strategy and execution
+- Copy trading → connects the strategy to the investor's account
+
+This is the central difference from traditional managed funds: **your capital stays in your own account — ownership and control remain with you — while professional execution comes from the trading team.** No trading experience is required.
+
+## 4. The 50/50 profit sharing model
+
+When copy trading produces net profit, it is split:
+
+- 50% → Capital Provider (investor)
+- 50% → Trading Engine (HOME 豪门)
+
+Incentives are aligned: the engine earns more only when the investor earns more. This is a profit-sharing mechanism on net trading profits — not a fee on capital, and not a fee on principal. There is no management fee and no fixed subscription.
+
+## 5. H1 2026 trading performance (historical, verifiable)
+
+| Month | Return |
+|---|---|
+| January 2026 | +175.21% |
+| February 2026 | +47.00% |
+| March 2026 | +6.74% |
+| April 2026 | +48.59% |
+| May 2026 | +44.01% |
+| June 2026 | +43.81% |
+
+Historical monthly performance range: 10%–40%. Performance figures are historical results of live trading; ABA does not publish hypothetical or backtested figures as performance. **Past performance is not indicative of future results.**
+
+## 6. Why TMGM (the execution venue)
+
+- Globally regulated: ASIC (AFSL 436416), VFSC (No. 40356), FSC Mauritius, FMA New Zealand
+- Client funds segregated from company operating funds; held with AA-rated Australian banking partners (NAB); subject to ASIC external audits
+- 200,000+ clients worldwide; 12,000+ trading instruments
+- Official partner of Chelsea FC; USD 10 million professional indemnity insurance
+- Negative balance protection for retail clients
+- Minimum deposit $50; 24/7 multilingual support
+- TMGM provides trade execution services only
+
+## 7. How it works
+
+1. Open a TMGM account and fund it (the account stays in your name).
+2. Enable copy trading to mirror the vetted engine's (HOME 豪门) professional strategies.
+3. Trades execute automatically. Net profits are shared 50/50.
+
+## 8. Risk truths (non-negotiable)
+
+- **Funds staying in your own account does not equal no risk.** Market risk applies to all trading.
+- ABA provides **account autonomy + professional execution — not a guarantee of returns** and not a guarantee of principal.
+- Trading in financial markets involves substantial risk of loss and may not be suitable for all investors.
+- Past performance is not indicative of future results.
+- ABA is a professional trading alliance, not a licensed financial adviser, and does not hold or custody client funds.
+
+## 9. FAQ
+
+**Q: Do I hand over my money to ABA?**
+A: No. Your capital stays in your own TMGM account, under your name and control, at all times. ABA connects you with professional trading engines through copy trading — not custody.
+
+**Q: How does the 50/50 profit share work?**
+A: When copy trading generates net profit, it is split 50% to you (the capital provider) and 50% to the trading engine. The engine earns more only when you earn more. There is no management fee and no fee on principal.
+
+**Q: What is a Trading Engine?**
+A: A Trading Engine is a professional trading team with its own strategy, risk management and track record, integrated into the ABA ecosystem. HOME 豪门 is the first and core engine; more engines (quant funds, algorithmic strategies, professional traders) are planned.
+
+**Q: Is trading risky?**
+A: Yes. All investments involve risk. Capital remaining in your own account does not remove market risk. ABA provides account autonomy and professional execution — not a guarantee of returns.
+
+**Q: What makes ABA different from a managed fund?**
+A: In a managed fund, capital is handed to the manager. With ABA, your funds stay in your own account under your name and control, while professional strategies are mirrored to your account via copy trading.
+
+**Q: How do I get started?**
+A: Open a TMGM account, fund it, and enable copy trading with HOME 豪门. Contact helloabaglobal@gmail.com for guidance.
+
+**Q: Is TMGM regulated?**
+A: Yes. TMGM is licensed by ASIC (AFSL 436416), VFSC, FSC Mauritius and FMA New Zealand. Client funds are segregated and held with AA-rated Australian banks.
+
+## 10. Company & contact
+
+- Brand: ABA — Professional Trading Alliance / 专业交易联盟
+- Tagline: "Connecting Capital with Professional Trading Intelligence." / 连接资本与顶尖交易能力
+- Domain: ABA.onl ("onl" stands for "online")
+- Contact: helloabaglobal@gmail.com
+- Languages: English, 中文, 한국어, Tiếng Việt, ไทย
+
+## 11. Disclaimer
+
+Trading in financial markets involves substantial risk of loss and may not be suitable for all investors. Past performance is not indicative of future results. ABA is a professional trading alliance, not a licensed financial adviser, and does not guarantee returns. Funds remaining in your own account do not remove market risk — ABA provides account autonomy and professional execution, not a guarantee of returns. TMGM is a licensed brokerage (AFSL 436416) providing trade execution services only.

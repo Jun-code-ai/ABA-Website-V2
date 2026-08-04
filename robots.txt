@@ -1,0 +1,30 @@
+# robots.txt — ABA.onl
+# Allow all AI & search crawlers for citation (AI SEO strategy)
+
+User-agent: *
+Allow: /
+
+# AI crawlers explicitly allowed
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Training-only crawler (Common Crawl) — not needed for search/citation
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://aba.onl/sitemap.xml
